@@ -19,7 +19,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "nhsuk-frontend": "^10.7.1",
+    "nhsuk-frontend": "^10.7.2",
     "sass": "^1.108.2"
   },
   "devDependencies": {
