@@ -20,14 +20,14 @@
   "license": "ISC",
   "dependencies": {
     "nhsuk-frontend": "^10.7.2",
-    "sass": "^1.108.2"
+    "sass": "^1.109.0"
   },
   "devDependencies": {
     "penthouse": "^2.3.3"
   },
   "overrides": {
-    "brace-expansion": "5.0.13",
+    "brace-expansion": "5.1.4",
     "extract-zip": "2.0.1",
-    "puppeteer": "25.18.1"
+    "puppeteer": "25.19.0"
   }
 }
