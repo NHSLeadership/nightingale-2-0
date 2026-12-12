@@ -1,4 +1,4 @@
-FROM node:8-alpine as builder
+FROM node:26.15.0-alpine as builder
 RUN apk add --no-cache git openssh
 ADD ssh-key /root/.ssh/id_rsa
 RUN chmod 600 /root/.ssh/id_rsa
