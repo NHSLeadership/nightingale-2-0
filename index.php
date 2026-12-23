@@ -9,7 +9,7 @@
  * @link      https://developer.wordpress.org/themes/basics/template-hierarchy/
  * @package   Nightingale
  * @copyright NHS Leadership Academy, Mahesh Murali P and Tony Blacker
- * @version   3.0.0 29th October 2026
+ * @version   3.0.1 23rd December 2026
  */
 
 get_header();

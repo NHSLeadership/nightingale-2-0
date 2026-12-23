@@ -6,8 +6,8 @@ Requires PHP: 8.0
 License: GPL v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.en.html
 Theme URI: https://digital.leadershipacademy.nhs.uk/digital-capabilities/websites/nightingale-theme-user-guide/
-Version: 3.0.0
-Stable tag: 3.0.0
+Version: 3.0.1
+Stable tag: 3.0.1
 
 
 == Description ==
@@ -42,6 +42,11 @@ one level only. To show further levels, we recommend using the right (or left) h
  behaves and whether the top level page is linked etc.
 
 == Changelog
+
+=3.0.1=
+* Security: fix overly permissive regular expressions in retina.js and skip-link-focus-fix.js
+* Update NHS.UK frontend to 10.7.2
+* Update build dependencies
 
 =3.0.0=
 * Major update: upgrade NHS.UK frontend from 8.x to 10.7
