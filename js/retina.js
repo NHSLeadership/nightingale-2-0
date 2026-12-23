@@ -6,7 +6,7 @@
 
     var hasWindow = typeof window !== 'undefined';
     var environment = Math.round(hasWindow ? window.devicePixelRatio || 1 : 1);
-    var srcReplace = /(\.[A-z]{3,4}\/?(\?.*)?)$/;
+    var srcReplace = /(\.[A-Za-z]{3,4}\/?(\?.*)?)$/;
     var inlineReplace = /url\(('|")?([^)'"]+)('|")?\)/i;
     var selector = '[data-rjs]';
     var processedAttr = 'data-rjs-processed';
